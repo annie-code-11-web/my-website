@@ -1,0 +1,709 @@
+
+body {
+    background-color: #eeeeee;
+    font-family: Tahoma;
+    margin: 0;
+    direction: rtl;
+    text-align: center;
+}
+
+/* سربرگ */
+header {
+    background-color: #171717;
+    color: white;
+    padding: 25px;
+}
+
+header h1 {
+    color: #b22222;
+    font-size: 35px;
+}
+
+header p {
+    color: #cccccc;
+}
+
+/* منوی سایت */
+nav {
+    background-color: #292929;
+    padding: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #dc143c;
+}
+
+/* بخش معرفی */
+#welcome {
+    background-color: #202020;
+    color: white;
+    padding: 60px;
+    margin: 20px;
+}
+
+#welcome h2 {
+    color: #dc143c;
+    font-size: 28px;
+}
+
+#welcome p {
+    font-size: 17px;
+    line-height: 30px;
+}
+
+#welcome a {
+    background-color: #b22222;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+}
+
+/* محصولات */
+#products {
+    padding: 30px;
+}
+
+#products h2 {
+    color: #991b1b;
+    font-size: 28px;
+}
+
+.product {
+    display: inline-block;
+    background-color: white;
+    width: 25%;
+    padding: 20px;
+    margin: 10px;
+    border: 1px solid #cccccc;
+}
+
+.product h3 {
+    color: #b22222;
+}
+
+.product p {
+    color: #333333;
+}
+
+#products a {
+    color: #b22222;
+}
+
+/* درباره ما */
+#about {
+    background-color: white;
+    padding: 30px;
+    margin: 20px;
+}
+
+#about h2 {
+    color: #b22222;
+}
+
+/* پایین صفحه */
+footer {
+    background-color: #171717;
+    color: white;
+    padding: 20px;
+}
+
+.product img {
+    width: 180px;
+    height: 150px;
+}
+
+.product {
+    vertical-align: top;
+    min-height: 260px;
+}
+
+#login {
+    background-color: white;
+    width: 50%;
+    margin: 50px auto;
+    padding: 30px;
+    border: 1px solid #cccccc;
+}
+
+#login h2 {
+    color: #b22222;
+}
+
+#login input {
+    padding: 10px;
+}
+
+#login input[type="submit"] {
+    background-color: #b22222;
+    color: white;
+    border: none;
+}
+
+#login input[type="reset"] {
+    background-color: #333333;
+    color: white;
+    border: none;
+}
+
+#login a {
+    color: #b22222;
+    text-decoration: none;
+}
+
+#register {
+    background-color: white;
+    width: 70%;
+    margin: 40px auto;
+    padding: 30px;
+    border: 1px solid #cccccc;
+}
+
+#register h2 {
+    color: #b22222;
+}
+
+#register table {
+    width: 90%;
+}
+
+#register td {
+    text-align: right;
+}
+
+#register input {
+    padding: 8px;
+}
+
+#register textarea {
+    padding: 8px;
+}
+
+#register select {
+    padding: 8px;
+}
+
+#register input[type="submit"] {
+    background-color: #b22222;
+    color: white;
+    border: none;
+}
+
+#register input[type="reset"] {
+    background-color: #333333;
+    color: white;
+    border: none;
+}
+
+#register a {
+    color: #b22222;
+    text-decoration: none;
+}
+
+
+
+.product-container .product {
+    width: auto;
+    margin: 0;
+}
+table {
+    width: 80%;
+    margin: 30px auto;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 15px;
+    text-align: center;
+}
+
+th {
+    background-color: #292929;
+    color: white;
+}
+
+td {
+    color: #333;
+}
+
+tr:hover {
+    background-color: #eee;
+}
+/* منوی سایت با Bootstrap */
+.site-nav {
+    background-color: #292929;
+    padding: 18px;
+}
+
+.site-nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    margin: 0;
+}
+
+.site-nav a:hover {
+    color: #dc143c;
+}
+
+/* کارت محصولات */
+.product {
+    display: block;
+    width: auto;
+    margin: 0;
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #cccccc;
+    vertical-align: top;
+}
+
+.product img {
+    width: 180px;
+    height: 150px;
+    object-fit: contain;
+}
+.product {
+    width: auto;
+    margin: 0;
+}
+/* افکت حرکت محصولات هنگام رفتن موس */
+.product {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.product:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+.product img {
+    transition: transform 0.3s ease;
+}
+
+.product:hover img {
+    transform: scale(1.12);
+}
+
+/* ===== پس زمینه اصلی سایت ===== */
+
+body {
+    background:
+        radial-gradient(ellipse at 10% 20%, rgba(150, 0, 30, 0.16), transparent 40%),
+        radial-gradient(ellipse at 90% 80%, rgba(120, 0, 20, 0.15), transparent 40%),
+        linear-gradient(135deg, #101010, #202020, #111111);
+
+    color: white;
+    font-family: Tahoma;
+}
+
+
+/* ===== سربرگ ===== */
+
+header {
+    background: linear-gradient(120deg, #111111, #301016, #111111);
+    padding: 35px;
+    border-bottom: 2px solid #a30d2d;
+}
+
+header h1 {
+    color: #ed174c;
+    text-shadow: 0 0 15px rgba(237, 23, 76, 0.4);
+}
+
+
+/* ===== منوی سایت ===== */
+
+nav, .site-nav {
+    background: rgba(35, 35, 35, 0.95);
+    padding: 20px;
+    border-bottom: 1px solid #50101e;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff174d;
+    text-shadow: 0 0 10px #ff174d;
+}
+
+
+/* ===== عنوان محصولات ===== */
+
+#products h2 {
+    color: #ff315d;
+    margin-bottom: 35px;
+    text-shadow: 0 0 12px rgba(255, 23, 77, 0.3);
+}
+
+
+/* ===== کارت محصولات ===== */
+
+.product {
+    background: linear-gradient(145deg, #292929, #181818);
+    border: 1px solid #414141;
+    border-radius: 22px;
+    padding: 22px;
+    margin: 0;
+    width: auto;
+    min-height: 300px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+
+    transition: all 0.35s ease;
+    cursor: pointer;
+    overflow: hidden;
+}
+
+/* افکت حرکت کارت */
+
+.product:hover {
+    transform: translateY(-10px) scale(1.03);
+    border-color: #ed174c;
+
+    box-shadow:
+        0 12px 30px rgba(0, 0, 0, 0.5),
+        0 0 15px rgba(237, 23, 76, 0.2);
+}
+
+
+/* ===== عکس محصولات ===== */
+
+.product img {
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+
+    padding: 12px;
+    border-radius: 18px;
+
+    background: linear-gradient(135deg, #eeeeee, #cccccc);
+
+    transition: all 0.4s ease;
+}
+
+/* بزرگ شدن عکس با حرکت موس */
+
+.product:hover img {
+    transform: scale(1.08);
+}
+
+
+/* ===== متن محصولات ===== */
+
+.product h3 {
+    color: #ff315d;
+    margin-top: 20px;
+    font-size: 21px;
+}
+
+.product p {
+    color: #dddddd;
+    line-height: 1.8;
+}
+
+
+/* ===== جدول ===== */
+
+table {
+    background-color: #222222;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+th {
+    background-color: #a30d2d;
+    color: white;
+}
+
+td {
+    color: white;
+}
+
+tr:hover td {
+    background-color: #3a2026;
+    color: white;
+}
+
+
+/* ===== بخش درباره ما ===== */
+
+#about {
+    background: linear-gradient(135deg, #242424, #171717);
+    border: 1px solid #414141;
+    border-radius: 20px;
+    color: white;
+}
+
+
+/* ===== بخش معرفی ===== */
+
+#welcome {
+    background: linear-gradient(135deg, #252525, #3a111b);
+    border: 1px solid #651326;
+    border-radius: 20px;
+}
+
+
+/* ===== فرم ورود و ثبت نام ===== */
+
+#login, #register {
+    background: linear-gradient(145deg, #292929, #171717);
+    border: 1px solid #555555;
+    border-radius: 20px;
+    color: white;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+#login input, #register input,
+#register textarea, #register select {
+    border-radius: 8px;
+    border: 1px solid #777;
+}
+
+#login input[type="submit"],
+#register input[type="submit"] {
+    background-color: #b20e35;
+    border-radius: 8px;
+    padding: 10px 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#login input[type="submit"]:hover,
+#register input[type="submit"]:hover {
+    background-color: #ed174c;
+    box-shadow: 0 0 12px rgba(237, 23, 76, 0.5);
+}
+
+
+/* ===== لینک ها ===== */
+
+a {
+    transition: 0.3s;
+}
+
+
+/* ===== پایین سایت ===== */
+
+footer {
+    background: linear-gradient(120deg, #111111, #301016);
+    border-top: 2px solid #a30d2d;
+    padding: 30px;
+}
+
+footer a {
+    color: #ff315d;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: white;
+}
+
+
+/* ===== نمایش بهتر در موبایل ===== */
+
+@media (max-width: 576px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    .product {
+        padding: 15px;
+    }
+
+    .product img {
+        height: 160px;
+    }
+
+    #login, #register {
+        width: 90%;
+    }
+
+}
+
+/* بنر اصلی صفحه خانه */
+
+#hero {
+    padding: 0;
+}
+
+.hero-content {
+    background:
+        radial-gradient(circle at 80% 50%,
+        rgba(190, 0, 45, 0.35), transparent 40%),
+        linear-gradient(120deg, #111111, #32101a);
+
+    border: 1px solid #7b1730;
+    border-radius: 25px;
+
+    padding: 65px 45px;
+    min-height: 330px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,0.4);
+}
+
+.hero-text {
+    max-width: 550px;
+}
+
+.hero-text h2 {
+    color: #ff315d;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hero-text p {
+    color: #dddddd;
+    font-size: 17px;
+    line-height: 2;
+}
+
+.hero-icon {
+    font-size: 140px;
+    color: #ed174c;
+    text-shadow: 0 0 35px rgba(237,23,76,0.5);
+    padding: 20px;
+}
+
+.hero-button {
+    display: inline-block;
+    background: #b20e35;
+    color: white !important;
+
+    padding: 13px 25px;
+    border-radius: 10px;
+
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #ed174c;
+    transform: translateY(-4px);
+    box-shadow: 0 0 18px rgba(237,23,76,0.4);
+}
+
+
+/* مزایای فروشگاه */
+
+.benefit {
+    background: linear-gradient(145deg,#292929,#171717);
+    border: 1px solid #444;
+    border-radius: 18px;
+
+    padding: 25px 15px;
+    transition: 0.3s;
+}
+
+.benefit:hover {
+    transform: translateY(-7px);
+    border-color: #ed174c;
+}
+
+.benefit i {
+    font-size: 35px;
+    color: #ed174c;
+    margin-bottom: 15px;
+}
+
+.benefit h3 {
+    color: white;
+    font-size: 20px;
+}
+
+.benefit p {
+    color: #ccc;
+}
+
+
+/* قیمت محصولات */
+
+.product .price {
+    color: #ff315d;
+    font-weight: bold;
+}
+
+
+/* درباره ما */
+
+#about {
+    background: linear-gradient(120deg,#292929,#1a1a1a);
+    color: white;
+    border: 1px solid #6d1930;
+    border-radius: 20px;
+    line-height: 2;
+}
+
+#about h2 {
+    color: #ff315d;
+}
+
+
+/* موبایل */
+
+@media(max-width:576px) {
+
+    .hero-content {
+        padding: 35px 20px;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .hero-text h2 {
+        font-size: 25px;
+    }
+
+    .hero-icon {
+        font-size: 90px;
+    }
+
+}
+#about {
+    width: 85%;
+    max-width: 1100px;
+    margin: 50px auto !important;
+    padding: 35px;
+
+    text-align: center;
+    box-sizing: border-box;
+}
+
+#about h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#about p {
+    text-align: center;
+    line-height: 2;
+}
+
+.hero-content {
+    background:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.65)),
+        url("../images/banner.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

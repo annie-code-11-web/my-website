@@ -14,6 +14,7 @@
 
     <!-- CSS اصلی سایت -->
     <link rel="stylesheet" href="Assset/CSS/style.css">
+</head>    
 
 <body dir="rtl">
 
@@ -51,97 +52,101 @@ align-items-center flex-wrap gap-4">
 
         <h2>فرم ثبت نام کاربران</h2>
 
-        <form action="">
+      
+<form action="">
 
-            <table align="center" cellpadding="10">
+    <div class="row g-3">
 
-                <tr>
-                    <td>نام:</td>
-                    <td>
-                        <input type="text" placeholder="نام خود را وارد کنید">
-                    </td>
-                </tr>
+        <div class="col-md-6 text-end">
+            <label class="form-label">نام:</label>
+            <input type="text" class="form-control"
+            placeholder="نام خود را وارد کنید">
+        </div>
 
-                <tr>
-                    <td>نام خانوادگی:</td>
-                    <td>
-                        <input type="text" placeholder="نام خانوادگی خود را وارد کنید">
-                    </td>
-                </tr>
+        <div class="col-md-6 text-end">
+            <label class="form-label">نام خانوادگی:</label>
+            <input type="text" class="form-control"
+            placeholder="نام خانوادگی خود را وارد کنید">
+        </div>
 
-                <tr>
-                    <td>نام کاربری:</td>
-                    <td>
-                        <input type="text" placeholder="نام کاربری">
-                    </td>
-                </tr>
+        <div class="col-md-6 text-end">
+            <label class="form-label">نام کاربری:</label>
+            <input type="text" class="form-control"
+            placeholder="نام کاربری">
+        </div>
 
-                <tr>
-                    <td>شماره تماس:</td>
-                    <td>
-                        <input type="text" placeholder="شماره موبایل">
-                    </td>
-                </tr>
+        <div class="col-md-6 text-end">
+            <label class="form-label">شماره تماس:</label>
+            <input type="tel" class="form-control"
+            placeholder="شماره موبایل">
+        </div>
 
-                <tr>
-                    <td>ایمیل:</td>
-                    <td>
-                        <input type="text" placeholder="ایمیل خود را وارد کنید">
-                    </td>
-                </tr>
+        <div class="col-md-6 text-end">
+            <label class="form-label">ایمیل:</label>
+            <input type="email" class="form-control"
+            placeholder="ایمیل خود را وارد کنید">
+        </div>
 
-                <tr>
-                    <td>رمز عبور:</td>
-                    <td>
-                        <input type="password" placeholder="رمز عبور">
-                    </td>
-                </tr>
+        <div class="col-md-6 text-end">
+            <label class="form-label">استان:</label>
+            <select class="form-select">
+                <option selected>انتخاب استان</option>
+                <option>تهران</option>
+                <option>قزوین</option>
+                <option>زنجان</option>
+                <option>اصفهان</option>
+                <option>فارس</option>
+            </select>
+        </div>
 
-                <tr>
-                    <td>تکرار رمز عبور:</td>
-                    <td>
-                        <input type="password" placeholder="تکرار رمز عبور">
-                    </td>
-                </tr>
+        <div class="col-md-6 text-end">
+            <label class="form-label">رمز عبور:</label>
+            <input type="password" class="form-control"
+            placeholder="رمز عبور">
+        </div>
 
-                <tr>
-                    <td>جنسیت:</td>
-                    <td>
-                        <input type="radio" name="gender"> مرد
-                        <input type="radio" name="gender"> زن
-                    </td>
-                </tr>
+        <div class="col-md-6 text-end">
+            <label class="form-label">تکرار رمز عبور:</label>
+            <input type="password" class="form-control"
+            placeholder="تکرار رمز عبور">
+        </div>
 
-                <tr>
-                    <td>استان:</td>
-                    <td>
-                        <select>
-                            <option>انتخاب استان</option>
-                            <option>تهران</option>
-                            <option>قزوین</option>
-                            <option>زنجان</option>
-                            <option>اصفهان</option>
-                            <option>فارس</option>
-                        </select>
-                    </td>
-                </tr>
+        <div class="col-12 text-end">
+            <label class="form-label d-block">جنسیت:</label>
 
-                <tr>
-                    <td>آدرس:</td>
-                    <td>
-                        <textarea cols="30" rows="5"
-                        placeholder="آدرس خود را وارد کنید"></textarea>
-                    </td>
-                </tr>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio"
+                name="gender" id="male">
+                <label class="form-check-label" for="male">مرد</label>
+            </div>
 
-                <tr>
-                    <td colspan="2" align="center">
-                        <input type="submit" value="ثبت نام">
-                        <input type="reset" value="پاک کردن">
-                    </td>
-                </tr>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio"
+                name="gender" id="female">
+                <label class="form-check-label" for="female">زن</label>
+            </div>
+        </div>
 
-            </table>
+        <div class="col-12 text-end">
+            <label class="form-label">آدرس:</label>
+            <textarea class="form-control" rows="4"
+            placeholder="آدرس خود را وارد کنید"></textarea>
+        </div>
+
+        <div class="col-12 text-center mt-4">
+            <button type="submit" class="btn btn-danger px-4">
+                <i class="fa-solid fa-user-plus"></i>
+                ثبت نام
+            </button>
+
+            <button type="reset" class="btn btn-outline-light px-4">
+                پاک کردن
+            </button>
+        </div>
+
+    </div>
+
+
 
         </form>
 

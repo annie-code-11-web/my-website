@@ -52,27 +52,40 @@ align-items-center flex-wrap gap-4">
 
         <h2>ورود کاربران</h2>
 
-        <form action="">
+        
 
-            <p>نام کاربری:</p>
-            <input type="text" name="username"
-            placeholder="نام کاربری خود را وارد کنید">
+            <form action="">
 
-            <br><br>
+    <div class="mb-3 text-end">
+        <label class="form-label">نام کاربری</label>
+        <input type="text" name="username"
+        class="form-control"
+        placeholder="نام کاربری خود را وارد کنید">
+    </div>
 
-            <p>رمز عبور:</p>
-            <input type="password" name="password"
-            placeholder="رمز عبور خود را وارد کنید">
+    <div class="mb-3 text-end">
+        <label class="form-label">رمز عبور:</label>
+        <input type="password" name="password"
+        class="form-control"
+        placeholder="رمز عبور خود را وارد کنید">
+    </div>
 
-            <br><br>
-
-            <input type="checkbox">
+    <div class="form-check text-end mb-4">
+        <input class="form-check-input" type="checkbox" id="remember">
+        <label class="form-check-label" for="remember">
             مرا به خاطر بسپار
+        </label>
+    </div>
 
-            <br><br>
+    <button type="submit" class="btn btn-danger px-4">
+        <i class="fa-solid fa-right-to-bracket"></i>
+        ورود
+    </button>
 
-            <input type="submit" value="ورود">
-            <input type="reset" value="پاک کردن">
+    <button type="reset" class="btn btn-outline-light px-4">
+        پاک کردن
+    </button>
+
 
         </form>
 
